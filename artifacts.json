@@ -12,6 +12,15 @@
       ]
     },
     {
+      "repo": "genie-one-workshop",
+      "title": "Genie One workshop",
+      "summary": "A hands-on storyline for business users: find, ask, specialists, skills, documents and schedules, with copyable prompts.",
+      "tags": ["Genie", "Workshop"],
+      "pages": [
+        {"path": "", "title": "One working day with Genie One", "desc": "Ten chapters and department tracks, each prompt with a copy button and the expected answer.", "kind": "Guide"}
+      ]
+    },
+    {
       "repo": "genie-deployment-checklist",
       "title": "Genie Agents deployment",
       "summary": "From a validated Genie Agent to an enterprise rollout.",
