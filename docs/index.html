@@ -69,8 +69,8 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
   <div class="wrap">
     <p class="eyebrow">Artifacts</p>
     <h1>Published guides, architectures and presentations</h1>
-    <p class="lede">Everything published on GitHub Pages, grouped by site: 7 sites, 19 pages. Every card opens in a new tab.</p>
-    <nav class="toc"><a href="#genie-deep-dive">Genie Flavours<b>2</b></a><a href="#genie-one-workshop">Genie One workshop<b>1</b></a><a href="#genie-deployment-checklist">Genie Agents deployment<b>2</b></a><a href="#data-platform-review">Data platform review<b>6</b></a><a href="#ai-agent-demo">Port-call data for AI agents<b>2</b></a><a href="#feature-store-credit-demo">Feature Store demo<b>3</b></a><a href="#azure-databricks-poc-architecture">Azure Databricks PoC architecture<b>3</b></a></nav>
+    <p class="lede">Everything published on GitHub Pages, grouped by site: 7 sites, 20 pages. Every card opens in a new tab.</p>
+    <nav class="toc"><a href="#genie-deep-dive">Genie Flavours<b>2</b></a><a href="#genie-one-workshop">Genie One workshop<b>2</b></a><a href="#genie-deployment-checklist">Genie Agents deployment<b>2</b></a><a href="#data-platform-review">Data platform review<b>6</b></a><a href="#ai-agent-demo">Port-call data for AI agents<b>2</b></a><a href="#feature-store-credit-demo">Feature Store demo<b>3</b></a><a href="#azure-databricks-poc-architecture">Azure Databricks PoC architecture<b>3</b></a></nav>
   </div>
 </header>
 <div class="bar">
@@ -134,6 +134,15 @@ footer{border-top:1px solid var(--line);padding:18px 0 30px;color:var(--muted);f
           <h3>One working day with Genie One</h3>
           <p>Ten chapters and department tracks, each prompt with a copy button and the expected answer.</p>
           <span class="url">koritadenada.github.io/genie-one-workshop/<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="https://koritadenada.github.io/genie-one-workshop/builders.html" target="_blank" rel="noopener" data-hay="genie one workshop genie builders session for data teams: descriptions, pages, a metric view, an agent with benchmarks, monitoring, budgets and bundles. guide genie workshop">
+        <div class="shot"><img loading="lazy" src="thumbs/genie-one-workshop__builders.jpg" alt=""></div>
+        <div class="body">
+          <span class="kind k-guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v16H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M4 20.5A1.5 1.5 0 0 0 5.5 22H20"/><path d="M8 7h8M8 11h6"/></svg>Guide</span>
+          <h3>Genie builders session</h3>
+          <p>For data teams: descriptions, Pages, a metric view, an agent with benchmarks, monitoring, budgets and bundles.</p>
+          <span class="url">koritadenada.github.io/genie-one-workshop/builders.html<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg></span>
         </div>
       </a>
     </div>
@@ -370,7 +379,7 @@ function apply(){
     c.querySelectorAll('.card').forEach(a=>{const ok=tagOk&&(!s||a.dataset.hay.includes(s));a.classList.toggle('hide',!ok);if(ok)k++;});
     c.classList.toggle('hide',!k);n+=k;
   });
-  cnt.textContent=n+' of 19 pages';empty.classList.toggle('hide',n>0);
+  cnt.textContent=n+' of 20 pages';empty.classList.toggle('hide',n>0);
 }
 q.addEventListener('input',apply);
 document.getElementById('tags').addEventListener('click',ev=>{

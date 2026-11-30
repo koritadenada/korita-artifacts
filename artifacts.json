@@ -17,7 +17,8 @@
       "summary": "A hands-on storyline for business users: find, ask, specialists, skills, documents and schedules, with copyable prompts.",
       "tags": ["Genie", "Workshop"],
       "pages": [
-        {"path": "", "title": "One working day with Genie One", "desc": "Ten chapters and department tracks, each prompt with a copy button and the expected answer.", "kind": "Guide"}
+        {"path": "", "title": "One working day with Genie One", "desc": "Ten chapters and department tracks, each prompt with a copy button and the expected answer.", "kind": "Guide"},
+        {"path": "builders.html", "title": "Genie builders session", "desc": "For data teams: descriptions, Pages, a metric view, an agent with benchmarks, monitoring, budgets and bundles.", "kind": "Guide"}
       ]
     },
     {
