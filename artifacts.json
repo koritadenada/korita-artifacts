@@ -7,8 +7,16 @@
       "summary": "Genie Code, Genie Agents and Genie One: one governed foundation, three experiences.",
       "tags": ["Genie"],
       "pages": [
-        {"path": "", "title": "Genie Flavours", "desc": "Landing page: pick a Genie experience to open it.", "kind": "Landing"},
-        {"path": "cicd-pipeline.html", "title": "Genie Agents CI/CD", "desc": "Dev, staging and prod with a benchmark gate, step by step.", "kind": "Animated"}
+        {"path": "", "title": "Genie Flavours", "desc": "Landing page: pick a Genie experience to open it.", "kind": "Landing"}
+      ]
+    },
+    {
+      "repo": "genie-agents-ci-cd",
+      "title": "Genie Agents CI/CD",
+      "summary": "Copyable GitHub Actions and bundle pipeline: a Genie Agent promoted from dev to prod only above 80% benchmark accuracy.",
+      "tags": ["Genie", "CI/CD"],
+      "pages": [
+        {"path": "cicd-pipeline.html", "title": "Genie Agents CI/CD", "desc": "Dev, staging and prod with a benchmark gate, and the components that run each step.", "kind": "Animated"}
       ]
     },
     {
