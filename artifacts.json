@@ -16,7 +16,7 @@
       "summary": "Copyable GitHub Actions and bundle pipeline: a Genie Agent promoted from dev to prod only above 80% benchmark accuracy.",
       "tags": ["Genie", "CI/CD"],
       "pages": [
-        {"path": "cicd-pipeline.html", "title": "Genie Agents CI/CD", "desc": "Dev, staging and prod with a benchmark gate, and the components that run each step.", "kind": "Animated"}
+        {"path": "cicd-pipeline.html", "title": "Genie Agents CI/CD", "desc": "Dev, a release candidate on prod data, then prod, with a benchmark gate and the components that run each step.", "kind": "Animated"}
       ]
     },
     {
